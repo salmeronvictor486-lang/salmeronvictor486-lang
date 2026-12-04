@@ -208,9 +208,9 @@ const GENERIC = {
   document: `<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h7M9 17h7"/>`,
 };
 const STACK = [
-  ["Sistemas y redes", [["Windows 10/11", "desktop"], ["Windows Server", "server"], ["Linux", "linux"], ["Ubuntu", "ubuntu"], ["Raspberry Pi", "raspberrypi"], ["Redes LAN", "network"], ["Ciberseguridad", "shield"], ["Backups", "backup"]]],
+  ["Sistemas y redes", [["Windows 10/11", "desktop"], ["Windows Server", "server"], ["Linux", "linux"], ["Ubuntu", "ubuntu"], ["Raspberry Pi", "raspberrypi"], ["Redes LAN", "network"], ["Sophos", "shield"], ["Backups", "backup"]]],
   ["Desarrollo", [["C++", "cplusplus"], ["Rust", "rust"], ["TypeScript", "typescript"], ["JavaScript", "javascript"], ["React", "react"], ["Tauri", "tauri"], ["SQLite", "sqlite"], ["HTML y CSS", "html5"]]],
-  ["Herramientas", [["Git", "git"], ["GitHub", "github"], ["GitHub Actions", "githubactions"], ["Cloudflare", "cloudflare"], ["Pi-hole", "pihole"], ["Claude Code", "claude"], ["Office", "document"]]],
+  ["Herramientas", [["Git", "git"], ["GitHub", "github"], ["GitHub Actions", "githubactions"], ["Cloudflare", "cloudflare"], ["Pi-hole", "pihole"], ["Acronis", "backup"], ["Claude Code", "claude"], ["Office", "document"]]],
 ];
 
 function stack(t) {

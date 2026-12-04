@@ -35,7 +35,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-dark.svg">
-  <img alt="Tecnologías. Sistemas y redes: Windows 10/11, Windows Server, Linux, Ubuntu, Raspberry Pi, redes LAN, ciberseguridad y backups. Desarrollo: C++, Rust, TypeScript, JavaScript, React, Tauri, SQLite, HTML y CSS. Herramientas: Git, GitHub, GitHub Actions, Cloudflare, Pi-hole, Claude Code y Office." src="assets/tecnologias-light.svg" width="100%">
+  <img alt="Tecnologías. Sistemas y redes: Windows 10/11, Windows Server, Linux, Ubuntu, Raspberry Pi, redes LAN, Sophos y backups. Desarrollo: C++, Rust, TypeScript, JavaScript, React, Tauri, SQLite, HTML y CSS. Herramientas: Git, GitHub, GitHub Actions, Cloudflare, Pi-hole, Acronis Cyber Protect Cloud, Claude Code y Office." src="assets/tecnologias-light.svg" width="100%">
 </picture>
 
 ### 🚀 Proyectos
