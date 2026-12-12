@@ -12,11 +12,6 @@
   <a href="https://victorsalmeron.dev/cv/cv-victor-salmeron-helpdesk-en.pdf"><img alt="Download CV (PDF, English)" src="https://img.shields.io/badge/CV-English-121211?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img alt="Terminal. $ whoami: Víctor Salmerón Gavilán, técnico IT, Help Desk y sistemas. $ cat formacion.txt: CFGM SMR en Salesians (2024–2026), nota media 8; CFGS DAM + ASIR en el Colegio Vedruna Vall (2026 → hoy). $ cat homelab.txt: Raspberry Pi 5 con Pi-hole (DNS con bloqueo de anuncios) y servidor NAS, en curso. $ systemctl status experiencia: técnico informático en CASARRAMONA (formación dual), de octubre de 2025 a junio de 2026 (9 meses). $ ping oportunidades: buscando prácticas o puesto junior en soporte IT, sistemas o desarrollo." src="assets/terminal-light.svg" width="100%">
-</picture>
-
 ### ⚡ Ahora mismo
 
 - 🎓 Estudiando **DAM y ASIR a la vez** en el Colegio Vedruna Vall (Barcelona).

@@ -1,4 +1,4 @@
-// Genera las imágenes del perfil de GitHub (banner, terminal, línea de tiempo, tecnologías,
+// Genera las imágenes del perfil de GitHub (banner, línea de tiempo, tecnologías,
 // panel de estadísticas y cierre), cada una en versión clara y oscura.
 // La ejecuta cada día .github/workflows/perfil.yml.
 //
@@ -118,46 +118,6 @@ function banner(t) {
   <text x="40" y="288" class="term" font-size="17" fill="${t.accent}">&gt;</text>
 ${rolesLine(62, 288, 17, t)}`;
   return svg(W, H, t, body, "Víctor Salmerón. Técnico informático que aprende haciendo. Soporte IT, sistemas y, cada día un poco más, desarrollo. " + ROLES.join(" · "), ["sans", "mono", "serif"]);
-}
-
-// ---------- Terminal "whoami" ----------
-// Solo datos reales del CV. Los comandos se escriben y las respuestas aparecen después.
-const SESSION = [
-  ["whoami", ["Víctor Salmerón Gavilán — técnico IT · Help Desk · sistemas"]],
-  ["cat formacion.txt", ["CFGM SMR · Salesians (2024–2026) · nota media 8", "CFGS DAM + ASIR · Colegio Vedruna Vall (2026 → hoy)"]],
-  ["systemctl status experiencia", ["● casarramona.service — Técnico informático (formación dual)", "   Active: completed · oct 2025 → jun 2026 (9 meses)"]],
-  ["cat homelab.txt", ["Raspberry Pi 5 · Pi-hole (DNS con bloqueo de anuncios) · servidor NAS — en curso"]],
-  ["ping oportunidades", ["Buscando prácticas o puesto junior en soporte IT, sistemas o desarrollo"]],
-];
-
-function terminal(t) {
-  const W = 880, size = 15, lh = 25, x = 32, top = 84;
-  const bg = t.name === "light" ? "#121211" : "#1a1a19", fg = "#eeebe4", dim = "#b9b6ad", acc = "#7d85ff", ok = "#4fd1a5";
-  const prompt = "victor@homelab:~$ ";
-  let y = top, time = 0.6, body = "";
-  body += `  <rect x=".5" y=".5" width="${W - 1}" height="HEIGHT" rx="14" fill="${bg}" stroke="${t.name === "light" ? "#121211" : "#2e2d2a"}"/>
-  <circle cx="28" cy="26" r="6" fill="#3d3c38"/><circle cx="48" cy="26" r="6" fill="#3d3c38"/><circle cx="68" cy="26" r="6" fill="#3d3c38"/>
-  <text x="${W / 2}" y="31" class="term" font-size="13" fill="${dim}" text-anchor="middle">victor@homelab: ~ — bash</text>
-  <line x1="0" y1="52" x2="${W}" y2="52" stroke="#2e2d2a"/>\n`;
-  for (const [cmd, lines] of SESSION) {
-    body += appear(time, `  <text x="${x}" y="${y}" class="term" font-size="${size}" fill="${acc}">${esc(prompt)}</text>`) + "\n";
-    body += typed(x + [...prompt].length * size * 0.6, y, cmd, size, fg, time + 0.25) + "\n";
-    time += 0.25 + [...cmd].length * 0.05 + 0.35;
-    y += lh;
-    for (const line of lines) {
-      const color = line.startsWith("●") ? ok : line.startsWith("   ") ? dim : fg;
-      body += appear(time, `  <text x="${x}" y="${y}" class="term" font-size="${size}" fill="${color}" xml:space="preserve">${esc(line)}</text>`) + "\n";
-      time += 0.12; y += lh;
-    }
-    time += 0.5; y += 8;
-  }
-  body += appear(time, `  <text x="${x}" y="${y}" class="term" font-size="${size}" fill="${acc}">${esc(prompt)}</text>
-  <rect x="${(x + [...prompt].length * size * 0.6).toFixed(1)}" y="${y - size * 0.8}" width="${(size * 0.55).toFixed(1)}" height="${size}" fill="${fg}">
-    <animate attributeName="opacity" values="1;0" dur="1.1s" calcMode="discrete" repeatCount="indefinite"/>
-  </rect>`) + "\n";
-  const H = y + 30;
-  const text = SESSION.map(([c, l]) => `$ ${c}\n${l.join("\n")}`).join("\n");
-  return svg(W, H, t, body.replace("HEIGHT", H - 1), "Terminal: " + text, ["mono"], "none");
 }
 
 // ---------- Línea de tiempo ----------
@@ -422,7 +382,6 @@ const updated = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short
 mkdirSync(OUT, { recursive: true });
 for (const [name, t] of Object.entries(THEMES)) {
   writeFileSync(join(OUT, `banner-${name}.svg`), banner(t));
-  writeFileSync(join(OUT, `terminal-${name}.svg`), terminal(t));
   writeFileSync(join(OUT, `camino-${name}.svg`), timeline(t));
   writeFileSync(join(OUT, `tecnologias-${name}.svg`), stack(t));
   writeFileSync(join(OUT, `contacto-${name}.svg`), footer(t));
