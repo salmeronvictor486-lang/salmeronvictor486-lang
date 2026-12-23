@@ -109,7 +109,7 @@ function rolesLine(x, y, size, t) {
 function banner(t) {
   const W = 880, H = 312;
   const body = `
-  <text x="40" y="44" class="mono" font-size="12" fill="${t.ink2}">Barcelona</text>
+  <text x="40" y="44" class="mono" font-size="12" fill="${t.ink2}">Soporte IT · Sistemas</text>
   <text x="${W - 40}" y="44" class="mono" font-size="12" fill="${t.accent}" text-anchor="end">victorsalmeron.dev</text>
   <text x="34" y="150" class="sans" font-size="96" font-weight="700" letter-spacing="-4.8" fill="${t.ink}">Víctor Salmerón<tspan fill="${t.accent}">.<animate attributeName="fill-opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></tspan></text>
   <text x="40" y="206" class="sans" font-size="24" font-weight="450" letter-spacing="-.4" fill="${t.ink}">Técnico informático que <tspan class="serif" font-size="27">aprende haciendo</tspan>.</text>
@@ -122,10 +122,10 @@ ${rolesLine(62, 288, 17, t)}`;
 
 // ---------- Línea de tiempo ----------
 const STEPS = [
-  ["2024", "CFGM SMR", "Salesians", "past"],
-  ["2025", "Técnico informático", "CASARRAMONA · 9 meses", "past"],
+  ["2024", "CFGM SMR", "Formación dual", "past"],
+  ["2025", "Técnico informático", "9 meses · 911 horas", "past"],
   ["2026", "SMR terminado", "Nota media 8", "past"],
-  ["Ahora", "DAM + ASIR", "Colegio Vedruna Vall", "now"],
+  ["Ahora", "DAM + ASIR", "Los dos a la vez", "now"],
   ["Objetivo", "Ingeniería Informática", "Después de DAM (2028)", "future"],
 ];
 
@@ -203,9 +203,9 @@ function footer(t) {
   <text x="40" y="48" class="mono" font-size="12" fill="${acc}">Contacto</text>
   <text x="34" y="128" class="sans" font-size="76" font-weight="700" letter-spacing="-3.6" fill="${fg}">¿Hablamos?</text>
   <text x="40" y="168" class="sans" font-size="18" fill="${dim}">Abierto a prácticas, formación dual y oportunidades junior en soporte IT,</text>
-  <text x="40" y="192" class="sans" font-size="18" fill="${dim}">sistemas o desarrollo en Barcelona y alrededores.</text>
+  <text x="40" y="192" class="sans" font-size="18" fill="${dim}">sistemas o desarrollo.</text>
   <text x="${W - 40}" y="128" class="sans" font-size="20" font-weight="600" fill="${acc}" text-anchor="end">victorsalmeron.dev ↗</text>`;
-  return svg(W, H, t, body, "¿Hablamos? Abierto a prácticas, formación dual y oportunidades junior en soporte IT, sistemas o desarrollo en Barcelona y alrededores. victorsalmeron.dev", ["sans", "mono"], "none");
+  return svg(W, H, t, body, "¿Hablamos? Abierto a prácticas, formación dual y oportunidades junior en soporte IT, sistemas o desarrollo. victorsalmeron.dev", ["sans", "mono"], "none");
 }
 
 // ---------- Datos ----------

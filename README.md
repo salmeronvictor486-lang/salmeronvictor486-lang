@@ -14,7 +14,7 @@
 
 ### ⚡ Ahora mismo
 
-- 🎓 Estudiando **DAM y ASIR a la vez** en el Colegio Vedruna Vall (Barcelona).
+- 🎓 Estudiando **DAM y ASIR a la vez**.
 - 🏠 Montando mi **homelab** con una Raspberry Pi 5: Pi-hole para bloquear anuncios en toda la red y un servidor NAS.
 - 🧠 Aprendiendo **C++** y mejorando en sistemas Windows y Linux.
 - 🤖 Desarrollando **TICO**, mi asistente de escritorio con IA.
@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/camino-dark.svg">
-  <img alt="Mi camino: 2024, CFGM SMR en Salesians → 2025, técnico informático en CASARRAMONA (9 meses) → 2026, SMR terminado con nota media 8 → ahora, DAM + ASIR en el Colegio Vedruna Vall → objetivo: Ingeniería Informática después de DAM (2028)." src="assets/camino-light.svg" width="100%">
+  <img alt="Mi camino: 2024, CFGM SMR en formación dual → 2025, técnico informático (9 meses, 911 horas) → 2026, SMR terminado con nota media 8 → ahora, DAM + ASIR a la vez → objetivo: Ingeniería Informática después de DAM (2028)." src="assets/camino-light.svg" width="100%">
 </picture>
 
 ### 🧰 Tecnologías
@@ -37,7 +37,7 @@
 
 <table>
   <tr>
-    <td width="42%"><img alt="Raspberry Pi 5 con ventilador activo y en su caja oficial, junto a la salida del comando pihole status" src="assets/homelab.webp"></td>
+    <td width="42%"><img alt="Raspberry Pi 5 con ventilador activo y en su caja oficial, junto a la salida del comando pihole status" src="assets/homelab-v2.webp"></td>
     <td>
       <b>Homelab · Raspberry Pi 5</b> <sub>(en curso)</sub><br>
       Mi propio servidor en casa: una Raspberry Pi 5 de 4 GB, montada por mí con refrigeración activa.
@@ -61,7 +61,7 @@
     </td>
   </tr>
   <tr>
-    <td width="42%"><a href="https://victorsalmeron.dev/"><img alt="Portada de victorsalmeron.dev" src="assets/web.jpg"></a></td>
+    <td width="42%"><a href="https://victorsalmeron.dev/"><img alt="Portada de victorsalmeron.dev" src="assets/web-v2.jpg"></a></td>
     <td>
       <b>victorsalmeron.dev</b><br>
       Mi web personal: portfolio, experiencia, formación y CV en castellano e inglés.
@@ -97,7 +97,7 @@
 <a href="https://victorsalmeron.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/contacto-dark.svg">
-    <img alt="¿Hablamos? Abierto a prácticas, formación dual y oportunidades junior en soporte IT, sistemas o desarrollo en Barcelona y alrededores. victorsalmeron.dev" src="assets/contacto-light.svg" width="100%">
+    <img alt="¿Hablamos? Abierto a prácticas, formación dual y oportunidades junior en soporte IT, sistemas o desarrollo. victorsalmeron.dev" src="assets/contacto-light.svg" width="100%">
   </picture>
 </a>
 
