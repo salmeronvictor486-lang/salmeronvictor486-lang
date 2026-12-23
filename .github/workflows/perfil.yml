@@ -6,7 +6,7 @@ on:
   workflow_dispatch: # botón "Run workflow" para actualizarlo a mano
   push:
     branches: [main]
-    paths: ["scripts/**", "assets/fonts/**", "assets/icons/**", "assets/3d-ajustes.json", ".github/workflows/perfil.yml"]
+    paths: ["scripts/**", "assets/fonts/**", "assets/3d-ajustes.json", ".github/workflows/perfil.yml"]
 
 permissions:
   contents: write
@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Banner y panel de estadísticas
+      - name: Panel de estadísticas
         run: node scripts/perfil.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
